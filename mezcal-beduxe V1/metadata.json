@@ -1,0 +1,6 @@
+{
+  "name": "Mezcal Beduxe",
+  "description": "Landing page premium e interactiva para el mezcal artesanal Beduxe de San Lorenzo Jilotepequillo, Oaxaca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
